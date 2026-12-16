@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS users(
+    id integer PRIMARY KEY,
+    name text NOT NULL,
+    email text NOT NULL COLLATE NOCASE UNIQUE,
+    created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+

@@ -1,0 +1,6 @@
+org/ddm/auth/api/schemas/UserRequest.class
+org/ddm/auth/config/AuthConfiguration.class
+org/ddm/auth/api/controllers/AuthController.class
+org/ddm/auth/api/services/AuthService.class
+org/ddm/auth/api/schemas/UserResponse.class
+org/ddm/auth/api/repositories/AuthRepository.class

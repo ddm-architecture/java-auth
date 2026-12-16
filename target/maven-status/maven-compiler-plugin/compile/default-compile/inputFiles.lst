@@ -1,0 +1,6 @@
+/Users/arturo/Documents/Github/ddm/ddm-java/java-auth/src/main/java/org/ddm/auth/api/controllers/AuthController.java
+/Users/arturo/Documents/Github/ddm/ddm-java/java-auth/src/main/java/org/ddm/auth/api/repositories/AuthRepository.java
+/Users/arturo/Documents/Github/ddm/ddm-java/java-auth/src/main/java/org/ddm/auth/api/schemas/UserRequest.java
+/Users/arturo/Documents/Github/ddm/ddm-java/java-auth/src/main/java/org/ddm/auth/api/schemas/UserResponse.java
+/Users/arturo/Documents/Github/ddm/ddm-java/java-auth/src/main/java/org/ddm/auth/api/services/AuthService.java
+/Users/arturo/Documents/Github/ddm/ddm-java/java-auth/src/main/java/org/ddm/auth/config/AuthConfiguration.java

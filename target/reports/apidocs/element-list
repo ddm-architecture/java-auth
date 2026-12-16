@@ -1,0 +1,5 @@
+org.ddm.auth.api.controllers
+org.ddm.auth.api.repositories
+org.ddm.auth.api.schemas
+org.ddm.auth.api.services
+org.ddm.auth.config
